@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Визия C: Тъмна | Непал Флоринг</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../data/shop.css">
+<style>
+:root{--ink:#191714;--muted:#6f6a62;--line:#e6e2db;--accent:#2b8a4b;--green:#2b8a4b;--sale:#e0611b;--price:#191714;--bg:#f4f1ec;--dark:#1b1f1a;--wood:#c79a5b;--r:12px}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:#fff;font-size:15px;line-height:1.5}
+.sec{padding:60px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px;flex-wrap:wrap}
+.sh h2{font-size:32px;font-weight:800;letter-spacing:-.025em}
+.sh p{color:var(--muted)}
+.more{font-weight:700;color:var(--green)}
+
+.top{background:#2a2f28;color:#cfd3cb;font-size:13px}
+.top .wrap{display:flex;gap:24px;height:36px;align-items:center;white-space:nowrap;overflow-x:auto}
+.top .r{margin-left:auto;display:flex;gap:16px}
+.top b{color:var(--wood)}
+.head{background:var(--dark);color:#fff;position:sticky;top:0;z-index:40}
+.hrow{display:flex;align-items:center;gap:26px;height:84px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:19px;white-space:nowrap}
+.logo img{width:54px;height:54px;background:#fff;border-radius:50%}
+.catbtn{display:flex;align-items:center;gap:10px;background:var(--green);color:#fff;border:0;border-radius:10px;padding:13px 18px;font-weight:700;white-space:nowrap}
+.search{flex:1;display:flex;background:#fff;border-radius:10px;overflow:hidden;max-width:620px}
+.search input{flex:1;border:0;padding:13px 16px;font:inherit;outline:0}
+.search button{border:0;background:#fff;padding:0 16px;font-size:18px}
+.hic{display:flex;gap:20px;align-items:center;margin-left:auto}
+.hic a{display:flex;flex-direction:column;align-items:center;font-size:11.5px;color:#cfd3cb;position:relative}
+.hic a span{font-size:20px;color:#fff}
+.hic em{position:absolute;top:-6px;right:-4px;background:var(--sale);color:#fff;font-style:normal;font-size:10.5px;border-radius:999px;padding:1px 6px}
+.hph{line-height:1.2;text-align:right}.hph small{display:block;color:#9aa096;font-size:12px}.hph b{font-size:18px}
+.nav{background:#252a24;border-top:1px solid #333a32}
+.nav .wrap{display:flex;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.nav a{color:#e5e7e2;padding:13px 16px;font-weight:600;font-size:14px;border-bottom:3px solid transparent}
+.nav a:hover,.nav a.act{border-color:var(--wood);color:#fff}
+.nav .sale{color:#ffb38a}
+.nav .r{margin-left:auto;color:var(--wood)}
+
+.hero{background:var(--dark);padding:0 0 26px}
+.hgrid{display:grid;grid-template-columns:1.9fr 1fr;gap:18px;padding-top:22px}
+.slider{height:480px;border-radius:16px}
+.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,17,14,.88),rgba(15,17,14,.1) 60%)}
+.slide .tx{position:absolute;z-index:2;left:44px;right:44px;bottom:54px;color:#fff}
+.slide .k{color:var(--wood);font-weight:700;letter-spacing:.14em;font-size:12px;text-transform:uppercase}
+.slide h2{font-size:46px;line-height:1.05;letter-spacing:-.03em;font-weight:800;margin:8px 0 12px;max-width:640px}
+.slide .row{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.slide .pr b{font-size:32px;font-weight:800}.slide .pr s{color:#bbb;margin-left:8px}
+.btn{display:inline-block;background:var(--green);color:#fff;padding:14px 24px;border-radius:10px;font-weight:700}
+.btn:hover{filter:brightness(1.1)}
+.btn-o{background:transparent;border:1.5px solid rgba(255,255,255,.5)}
+.hs{display:grid;gap:18px}
+.ht{position:relative;border-radius:16px;overflow:hidden;color:#fff;min-height:231px;display:flex;align-items:flex-end}
+.ht img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ht::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.78),transparent 60%)}
+.ht div{position:relative;z-index:1;padding:20px}
+.ht small{color:var(--wood);font-weight:700;letter-spacing:.1em;font-size:11px}
+.ht h3{font-size:21px;font-weight:800;line-height:1.15}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:18px}
+.stats div{background:#252a24;border-radius:12px;padding:16px 18px;color:#cfd3cb;font-size:13px}
+.stats b{display:block;color:#fff;font-size:20px;font-weight:800}
+
+.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.cat{text-align:center}
+.cat .c{aspect-ratio:1/1;border-radius:50%;overflow:hidden;border:4px solid #fff;box-shadow:0 0 0 1px var(--line);transition:.2s}
+.cat:hover .c{box-shadow:0 0 0 2px var(--green)}
+.cat img{width:100%;height:100%;object-fit:cover}
+.cat h3{font-size:15px;font-weight:700;margin-top:12px}
+.cat p{font-size:13px;color:var(--muted)}
+
+/* каталог с филтри */
+.shop{background:var(--bg)}
+.sgrid{display:grid;grid-template-columns:260px 1fr;gap:24px}
+.filters{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;align-self:start;position:sticky;top:140px}
+.filters h4{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:16px 0 8px}
+.filters h4:first-child{margin-top:0}
+.filters label{display:flex;justify-content:space-between;gap:8px;font-size:14px;padding:4px 0;cursor:pointer}
+.filters label span{color:var(--muted);font-size:12.5px}
+.filters input{accent-color:var(--green);margin-right:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:5px 10px;font-size:13px}
+.chips button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.range{display:flex;gap:8px}.range input{width:100%;border:1px solid var(--line);border-radius:8px;padding:8px;font:inherit;margin:0}
+.bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;gap:12px;flex-wrap:wrap}
+.bar select{border:1px solid var(--line);border-radius:8px;padding:9px 12px;font:inherit;background:#fff}
+.shop .pgrid{grid-template-columns:repeat(4,1fr)}
+
+.help{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.hcard{border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:8px}
+.hcard i{font-style:normal;font-size:28px}
+.hcard h3{font-size:19px;font-weight:800}
+.hcard p{color:var(--muted);font-size:14.5px}
+.hcard .pl{font-size:14px;margin-top:6px}
+.hcard .pl div{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:7px 0}
+.hcard a.more{margin-top:auto;padding-top:8px}
+
+.brands{display:grid;grid-template-columns:repeat(8,1fr);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.brands a{padding:22px 8px;text-align:center;font-weight:800;color:#4a463f;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.brands a:nth-child(8n){border-right:0}
+.brands a:nth-last-child(-n+8){border-bottom:0}
+.brands a span{display:block;font-weight:500;font-size:12px;color:var(--muted)}
+.brands a:hover{background:var(--bg);color:var(--green)}
+
+.proj{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:220px 220px;gap:12px}
+.proj figure{position:relative;border-radius:14px;overflow:hidden}
+.proj figure:first-child{grid-row:span 2}
+.proj img{width:100%;height:100%;object-fit:cover}
+.proj figcaption{position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;font-size:12.5px;font-weight:600;padding:4px 12px}
+
+.store{background:var(--dark);color:#e5e7e2;border-radius:20px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.store .tx{padding:44px}
+.store h2{font-size:30px;font-weight:800;color:#fff;margin-bottom:6px}
+.store dl{display:grid;grid-template-columns:140px 1fr;gap:10px;margin:22px 0;font-size:15px}
+.store dt{color:#9aa096}
+.store iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.3)}
+
+footer{background:#141713;color:#a2a79e;padding:56px 0 24px;font-size:14px;margin-top:60px}
+.fg{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:28px}
+footer h4{color:#fff;margin-bottom:14px}
+footer li{list-style:none;padding:4px 0}
+footer a:hover{color:#fff}
+.copy{border-top:1px solid #2a3028;margin-top:40px;padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px}
+
+@media (max-width:1180px){.cats{grid-template-columns:repeat(3,1fr)}.shop .pgrid{grid-template-columns:repeat(3,1fr)}.brands{grid-template-columns:repeat(4,1fr)}.brands a:nth-child(4n){border-right:0}.fg{grid-template-columns:1fr 1fr 1fr}}
+@media (max-width:900px){
+ .search,.hph,.catbtn{display:none}.hrow{height:68px}
+ .hgrid,.store{grid-template-columns:1fr}.slider{height:420px}.slide .tx{left:22px;right:22px;bottom:44px}.slide h2{font-size:30px}
+ .hs{grid-template-columns:1fr 1fr}.ht{min-height:170px}.stats{grid-template-columns:1fr 1fr}
+ .sgrid{grid-template-columns:1fr}.filters{position:static;display:none}.mfilt{display:inline-block!important}
+ .help{grid-template-columns:1fr}.proj{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}.proj figure:first-child{grid-column:span 2;grid-row:auto}
+}
+@media (max-width:600px){.cats{grid-template-columns:repeat(3,1fr);gap:10px}.cat h3{font-size:13px}.cat p{display:none}.hs{grid-template-columns:1fr}.shop .pgrid{grid-template-columns:repeat(2,1fr)}.brands{grid-template-columns:repeat(2,1fr)}.brands a{border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}.fg{grid-template-columns:1fr 1fr}.store dl{grid-template-columns:1fr;gap:2px}.store dt{margin-top:8px}.store .tx{padding:26px}.sh h2{font-size:25px}.logo{font-size:16px}.logo img{width:44px;height:44px}.hic{gap:14px}.hic a{font-size:0}}
+.mfilt{display:none;border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 14px;font-weight:600}
+.msearch{display:none}
+@media (max-width:900px){.msearch{display:block;background:var(--dark);padding:0 14px 12px}.msearch input{width:100%;border:0;border-radius:10px;padding:12px 14px;font:inherit}}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <span>Доставка в цялата страна за <b>3 до 5 работни дни</b></span>
+  <span>Безплатна доставка в София над <b>200 €</b></span>
+  <span>Монтаж с <b>15 години</b> гаранция</span>
+  <div class="r"><a href="#">Шоурум</a><a href="#">Въпроси</a><a href="#">Вход</a></div>
+</div></div>
+
+<div class="head navwrap">
+  <div class="wrap hrow">
+    <a class="logo" href="#"><img src="../img/logo.png" alt="Непал Флоринг">Непал Флоринг</a>
+    <button class="catbtn">☰ Каталог</button>
+    <form class="search" onsubmit="return false"><input placeholder="Търсене: ламинат 8 мм, рибена кост, Quick-Step…"><button>🔍</button></form>
+    <div class="hic">
+      <div class="hph"><small>Магазин и Viber</small><b>087 666 5251</b></div>
+      <a href="tel:+359876665251"><span>📞</span>Обаждане</a>
+      <a href="#"><span>♡</span>Любими</a>
+      <a href="#"><span>🛒</span>Количка<em data-cart>0</em></a>
+    </div>
+  </div>
+  <div class="msearch"><input placeholder="Търсене на продукт"></div>
+  <nav class="nav"><div class="wrap">
+    <a href="#" data-mega="laminat">Ламинат</a><a href="#" data-mega="trisloen">Трислоен паркет</a><a href="#" data-mega="spc">Винил LVT и SPC</a><a href="#" data-mega="ribena">Рибена кост</a><a href="#" data-mega="estestven">Естествен паркет</a><a href="#" data-mega="aksesoari">Аксесоари</a><a href="#" data-mega="steni">Стенни декори</a><a href="#" data-mega="uslugi">Монтаж</a><a class="sale" href="#">Промоции</a><a class="r" href="#">Обекти</a>
+  </div></nav>
+  <div id="mega"></div>
+</div>
+
+<section class="hero"><div class="wrap">
+  <div class="hgrid">
+    <div class="slider" data-slider>
+      <div class="slide on"><img src="../img/room/3730.jpg" alt=""><div class="tx"><span class="k">Трислоен паркет Intasa</span><h2>Натурален дъб Елеганс, 14 мм</h2><div class="row"><span class="pr"><b>53,90 €</b>/м²<s>63,80 €</s></span><a class="btn" href="#">Към продукта</a></div></div></div>
+      <div class="slide"><img src="../img/room/2868.jpg" alt=""><div class="tx"><span class="k">Винил SPC Floor V</span><h2>11 декора на една цена</h2><div class="row"><span class="pr"><b>15,50 €</b>/м²<s>до 20,71 €</s></span><a class="btn" href="#">Виж всички</a></div></div></div>
+      <div class="slide"><img src="../img/room/310.jpg" alt=""><div class="tx"><span class="k">Ламинат рибена кост</span><h2>Седем декора дъб, AC5, 8 мм</h2><div class="row"><span class="pr"><b>26,39 €</b>/м²</span><a class="btn" href="#">Виж декорите</a></div></div></div>
+      <div class="dots"><button class="dot on"></button><button class="dot"></button><button class="dot"></button></div>
+    </div>
+    <div class="hs">
+      <a class="ht" href="#"><img src="../img/room/1106.jpg" alt=""><div><small>ДО -22%</small><h3>Дъбов трислоен паркет от 45,50 €/м²</h3></div></a>
+      <a class="ht" href="#"><img src="../img/room/304.jpg" alt=""><div><small>УСЛУГА</small><h3>Безплатен монтаж при избрани ламинати</h3></div></a>
+    </div>
+  </div>
+  <div class="stats">
+    <div><b>1 500+</b>продукта в каталога</div>
+    <div><b>19 марки</b>от европейски производители</div>
+    <div><b>от 2008 г.</b>монтираме подови настилки</div>
+    <div><b>15 години</b>гаранция на монтажа</div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="sh"><div><h2>Пазарувайте по категория</h2></div><a class="more" href="#">Целият каталог →</a></div>
+  <div class="cats">
+    <a class="cat" href="#"><div class="c"><img src="../img/room/2295.jpg" alt=""></div><h3>Ламинат</h3><p>от 8,68 €/м²</p></a>
+    <a class="cat" href="#"><div class="c"><img src="../img/room/1121.jpg" alt=""></div><h3>Трислоен паркет</h3><p>от 45,50 €/м²</p></a>
+    <a class="cat" href="#"><div class="c"><img src="../img/room/2599.jpg" alt=""></div><h3>Винил SPC</h3><p>от 15,50 €/м²</p></a>
+    <a class="cat" href="#"><div class="c"><img src="../img/room/298.jpg" alt=""></div><h3>Рибена кост</h3><p>ламинат, SPC, паркет</p></a>
+    <a class="cat" href="#"><div class="c"><img src="../img/p/3227.jpg" alt=""></div><h3>Первази</h3><p>от 2,32 €</p></a>
+    <a class="cat" href="#"><div class="c"><img src="../img/room/3428.jpg" alt=""></div><h3>Стенни декори</h3><p>панели, ламперия</p></a>
+  </div>
+</div></section>
+
+<section class="sec shop"><div class="wrap">
+  <div class="sh"><div><h2>Ламиниран паркет</h2><p>Пример за страница на категория: филтри вляво, продукти вдясно.</p></div></div>
+  <div class="sgrid">
+    <aside class="filters">
+      <h4>Марка</h4>
+      <label><span style="color:inherit"><input type="checkbox">Quick-Step</span><span>323</span></label>
+      <label><span style="color:inherit"><input type="checkbox">Classen</span><span>216</span></label>
+      <label><span style="color:inherit"><input type="checkbox">Kronopol</span><span>155</span></label>
+      <label><span style="color:inherit"><input type="checkbox">Kronotex</span><span>154</span></label>
+      <label><span style="color:inherit"><input type="checkbox">EGGER</span><span>153</span></label>
+      <label><span style="color:inherit"><input type="checkbox">Kaindl</span><span>145</span></label>
+      <h4>Дебелина</h4>
+      <div class="chips"><button>7 мм</button><button>8 мм</button><button>8,5 мм</button><button>9 мм</button><button>10 мм</button><button>12 мм</button></div>
+      <h4>Клас</h4>
+      <div class="chips"><button>AC3/31</button><button>AC4/32</button><button>AC5/33</button></div>
+      <h4>Подредба</h4>
+      <label><span style="color:inherit"><input type="checkbox">Права дъска</span></label>
+      <label><span style="color:inherit"><input type="checkbox">Рибена кост</span></label>
+      <label><span style="color:inherit"><input type="checkbox">Шеврон</span></label>
+      <h4>Свойства</h4>
+      <label><span style="color:inherit"><input type="checkbox">Влагоустойчив</span></label>
+      <label><span style="color:inherit"><input type="checkbox">За подово отопление</span></label>
+      <label><span style="color:inherit"><input type="checkbox">4V фуга</span></label>
+      <h4>Цена за м²</h4>
+      <div class="range"><input value="8"><input value="30"></div>
+    </aside>
+    <div>
+      <div class="bar"><button class="mfilt">Филтри</button><span style="color:var(--muted)">Показани 12 продукта</span><select><option>Подреди: най-продавани</option><option>Цена: възходяща</option><option>Цена: низходяща</option><option>Отстъпка</option></select></div>
+      <div class="pgrid" data-products="laminat" data-limit="12"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" data-tabs><div class="wrap">
+  <div class="sh"><div class="tabs"><button class="on" data-tab="promo">Промоции</button><button data-tab="trisloen">Трислоен паркет</button><button data-tab="spc">Винил SPC</button><button data-tab="ribena">Рибена кост</button><button data-tab="aksesoari">Аксесоари</button></div>
+  <div class="arrows"><button data-scroll="prev" data-target="row2">‹</button><button data-scroll="next" data-target="row2">›</button></div></div>
+  <div class="prow" id="row2" data-products="promo" data-limit="14" data-tab-grid></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+  <div class="help">
+    <div class="hcard"><i>🏬</i><h3>Шоурум с мостри</h3><p>Всички настилки на живо, на ул. „Сребърна“ 15, до Paradise Center. Безплатен паркинг.</p><a class="more" href="#">Как да стигнете →</a></div>
+    <div class="hcard"><i>🛠</i><h3>Монтаж с гаранция</h3>
+      <div class="pl"><div><span>Ламинат</span><b>7,00 €/м²</b></div><div><span>Рибена кост</span><b>16,00 €/м²</b></div><div><span>Винил SPC</span><b>от 7,16 €/м²</b></div><div><span>Трислоен паркет</span><b>от 15,34 €/м²</b></div></div>
+      <a class="more" href="#">Всички цени →</a></div>
+    <div class="hcard"><i>📏</i><h3>Оглед и оферта</h3><p>Замерваме, проверяваме основата и смятаме броя пакети, подложката и первазите.</p><a class="more" href="tel:+359878138103">087 813 8103 →</a></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+  <div class="sh"><div><h2>Марки</h2><p>брой продукти в магазина</p></div></div>
+  <div class="brands">
+    <a href="#">Quick-Step<span>323</span></a><a href="#">Classen<span>216</span></a><a href="#">Kronopol<span>155</span></a><a href="#">Kronotex<span>154</span></a><a href="#">EGGER<span>153</span></a><a href="#">Kaindl<span>145</span></a><a href="#">Finsa<span>113</span></a><a href="#">Arbiton<span>88</span></a>
+    <a href="#">VOX<span>62</span></a><a href="#">Floor V<span>48</span></a><a href="#">Ter Hürne<span>25</span></a><a href="#">Forestfeel<span>15</span></a><a href="#">The Twelve<span>12</span></a><a href="#">Intasa<span>12</span></a><a href="#">Barlinek<span>6</span></a><a href="#">Floorart<span>6</span></a>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+  <div class="sh"><div><h2>Изпълнени обекти</h2><p>монтирани от нашия екип</p></div><a class="more" href="#">Всички обекти →</a></div>
+  <div class="proj">
+    <figure><img src="../img/hol-trapezaria.jpg" alt=""><figcaption>Ламинат, хол и трапезария</figcaption></figure>
+    <figure><img src="../img/ribena-kost-svetla.jpg" alt=""><figcaption>Рибена кост</figcaption></figure>
+    <figure><img src="../img/stalbi-2.jpg" alt=""><figcaption>Стълби</figcaption></figure>
+    <figure><img src="../img/koridor.jpg" alt=""><figcaption>Винил SPC</figcaption></figure>
+    <figure><img src="../img/stenni-paneli.jpg" alt=""><figcaption>Стенни ламели</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+  <div class="store">
+    <div class="tx"><h2>Шоурум в София</h2><p style="color:#9aa096">кв. Хладилника, ул. „Сребърна“ 15</p>
+      <dl><dt>Пн-Пт</dt><dd>9:30-18:30</dd><dt>Събота</dt><dd>10:00-16:00</dd><dt>Неделя</dt><dd>почивен ден</dd><dt>Магазин, Viber</dt><dd><b>087 666 5251</b></dd><dt>Оглед, монтаж</dt><dd><b>087 813 8103</b></dd><dt>Имейл</dt><dd>nepalflooringshop@gmail.com</dd></dl>
+      <a class="btn" href="#">Навигация до шоурума</a></div>
+    <iframe title="Карта" loading="lazy" src="https://www.google.com/maps?q=%D1%83%D0%BB.+%D0%A1%D1%80%D0%B5%D0%B1%D1%8A%D1%80%D0%BD%D0%B0+15,+%D0%A1%D0%BE%D1%84%D0%B8%D1%8F&output=embed"></iframe>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="fg">
+    <div><a class="logo" href="#" style="color:#fff"><img src="../img/logo.png" alt="">Непал Флоринг</a><p style="margin-top:14px">Подови настилки, аксесоари и монтаж. Шоурум в София, доставка в цялата страна.</p><p style="margin-top:10px;color:#fff"><b>087 666 5251</b></p></div>
+    <div><h4>Настилки</h4><ul><li><a href="#">Ламиниран паркет</a></li><li><a href="#">Трислоен паркет</a></li><li><a href="#">Винил LVT и SPC</a></li><li><a href="#">Естествен паркет</a></li><li><a href="#">Рибена кост</a></li></ul></div>
+    <div><h4>Аксесоари</h4><ul><li><a href="#">Первази</a></li><li><a href="#">Лайсни</a></li><li><a href="#">Подложки</a></li><li><a href="#">Лепила</a></li><li><a href="#">Стенни декори</a></li></ul></div>
+    <div><h4>Услуги</h4><ul><li><a href="#">Монтаж</a></li><li><a href="#">Безплатен монтаж</a></li><li><a href="#">Замазка</a></li><li><a href="#">Обекти</a></li><li><a href="#">Блог</a></li></ul></div>
+    <div><h4>Помощ</h4><ul><li><a href="#">Доставка</a></li><li><a href="#">Връщане</a></li><li><a href="#">Общи условия</a></li><li><a href="#">Въпроси</a></li><li><a href="#">Бисквитки</a></li></ul></div>
+  </div>
+  <div class="copy"><span>© 2026 „Непал Флоринг“ ЕООД</span><span>Цените на настилките са в евро за 1 м²</span></div>
+</div></footer>
+
+<script src="../data/products.js"></script>
+<script src="../data/shop.js"></script>
+<script>document.querySelectorAll('.chips').forEach(c=>c.addEventListener('click',e=>{if(e.target.tagName==='BUTTON')e.target.classList.toggle('on')}));</script>
+</body>
+</html>
