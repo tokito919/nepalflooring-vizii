@@ -1,0 +1,16 @@
+const C={laminat:['Ламинат','Дебелина от 7 до 12 мм, клас AC4 и AC5. За подово отопление и за влажни помещения има отделни серии.'],trisloen:['Трислоен паркет','Горен слой от истински дъб върху устойчива основа. Монтира се плаващо или с лепене.'],spc:['Винил и SPC','Тънък и водоустойчив под за кухня, коридор и за ремонт върху стара настилка.'],ribena:['Рибена кост','Същото редене в ламинат, SPC и трислоен паркет.'],promo:['Намаления','Подове с намалена цена от всички видове.']};
+const q=new URLSearchParams(location.search),v=C[q.get('v')]?q.get('v'):'laminat';
+$('h1').textContent=C[v][0];$('.ct p').textContent=C[v][1];document.title=C[v][0]+' | Непал Флоринг';
+$('.sw').innerHTML=Object.keys(C).map(k=>`<a href="?v=${k}"${k===v?' aria-current="page"':''}>${C[k][0]}</a>`).join('');
+const L=P.filter(p=>v==='ribena'?/рибена/i.test(p.name):v==='promo'?p.old&&p.cat!=='aksesoari':p.cat===v);
+const F={'Цена':p=>p.price<15?'до 15 €':p.price<25?'15 до 25 €':p.price<50?'25 до 50 €':'над 50 €','Промоция':p=>v!=='promo'&&p.old?'С намалена цена':'','Марка':p=>p.brand,'Материал':p=>v==='ribena'||v==='promo'?MAT[p.cat]:'','Дебелина':p=>(p.spec.match(/[\d,]+ мм/)||[''])[0],'Клас':p=>(p.spec.match(/AC\d\/\d+/)||[''])[0]};
+const ord=['до 15 €','15 до 25 €','25 до 50 €','над 50 €'],f=$('form');
+f.innerHTML=Object.entries(F).map(([k,fn])=>{const m={};L.forEach(p=>{const x=fn(p);if(x)m[x]=(m[x]||0)+1});
+ const ks=Object.keys(m).sort((a,b)=>k==='Цена'?ord.indexOf(a)-ord.indexOf(b):a.localeCompare(b,'bg',{numeric:true}));
+ return ks.length>1||(k==='Промоция'&&ks.length)?`<fieldset><legend>${k}</legend>${ks.map(x=>`<label><input type="checkbox" name="${k}" value="${x}">${x}<span>${m[x]}</span></label>`).join('')}</fieldset>`:''}).join('');
+if(matchMedia('(max-width:800px)').matches)$('.fl').open=false;
+const draw=()=>{const on={};$$('input:checked',f).forEach(i=>(on[i.name]??=[]).push(i.value));
+ let r=L.filter(p=>Object.entries(on).every(([k,a])=>a.includes(F[k](p))));const s=+$('select').value;if(s)r=[...r].sort((a,b)=>s*(a.price-b.price));
+ $('#n').textContent=r.length+(r.length===1?' продукт':' продукта');
+ $('#g').innerHTML=r.map(card).join('')||'<p class="none">Няма под с тази комбинация. Махни някой от филтрите.</p>'};
+f.onchange=$('select').onchange=draw;draw();
