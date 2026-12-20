@@ -1,7 +1,7 @@
-:root{--ink:#191b19;--mu:#6a6f6a;--line:#dcdedb;--s:#f3f4f2;--g:#1d4732;--red:#a5281d;--gap:clamp(12px,1.4vw,20px);--pad:clamp(18px,3.4vw,56px);--sec:clamp(72px,9vw,144px)}
+:root{--bg:#f8f3eb;--ink:#30241b;--mu:#736456;--line:#ddd0be;--s:#ede4d6;--g:#5e412c;--red:#a3301c;--gap:clamp(12px,1.4vw,20px);--pad:clamp(18px,3.4vw,56px);--sec:clamp(72px,9vw,144px)}
 *{box-sizing:border-box;margin:0;min-width:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font:400 16px/1.55 "Wix Madefor Display",system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{font:400 16px/1.55 "Wix Madefor Display",system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{display:block;width:100%;height:100%;object-fit:cover}
 a{color:inherit;text-decoration:none}
 button,input,select{font:inherit;color:inherit}
@@ -17,12 +17,12 @@ h3{font-size:17px;font-weight:500;line-height:1.35}
 .mu{color:var(--mu)}
 .lnk{display:inline-block;border-bottom:1px solid currentColor;padding-bottom:3px;font-weight:500}
 .lnk:hover{color:var(--g)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 30px;background:var(--ink);color:#fff;font-weight:500;transition:background .2s}
-.btn:hover{background:var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 30px;background:var(--g);color:#fff;font-weight:500;transition:background .2s}
+.btn:hover{background:var(--ink)}
 /* горна част */
 .note{background:var(--s);font-size:14px}
 .note .w{display:flex;justify-content:space-between;gap:24px;padding-block:9px}
-header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:clamp(20px,2.6vw,48px);min-height:80px}
 .logo{display:flex;align-items:center;gap:11px;font-size:19px;font-weight:600;letter-spacing:-.02em;white-space:nowrap}
 .logo img{width:46px;height:46px}
@@ -32,7 +32,7 @@ header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid 
 .ic{display:flex;align-items:center;gap:6px}
 .ic a,.ic button{display:flex;align-items:center;justify-content:center;gap:6px;min-width:44px;min-height:44px;font-size:15px;font-weight:500;white-space:nowrap}
 .burger{display:none!important}
-.mp{position:absolute;inset:100% 0 auto;background:#fff;border-bottom:1px solid var(--line);visibility:hidden;opacity:0;transition:opacity .18s,visibility .18s}
+.mp{position:absolute;inset:100% 0 auto;background:var(--bg);border-bottom:1px solid var(--line);visibility:hidden;opacity:0;transition:opacity .18s,visibility .18s}
 .ni.on .mp{visibility:visible;opacity:1}
 .mp>.w{display:grid;grid-template-columns:repeat(3,1fr) 1.5fr;gap:40px;padding-block:40px 48px}
 .mp b{display:block;font-weight:400;font-size:14px;color:var(--mu);margin-bottom:12px}
@@ -54,7 +54,7 @@ header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid 
 .hero .act{display:flex;flex-wrap:wrap;align-items:center;gap:16px 30px}
 .hero figure{position:relative}
 .hero figure img{position:absolute;inset:0}
-.cap{position:absolute;right:0;bottom:0;background:#fff;padding:16px 24px;font-size:15px;line-height:1.4}
+.cap{position:absolute;right:0;bottom:0;background:var(--bg);padding:16px 24px;font-size:15px;line-height:1.4}
 .cap b{font-weight:500;display:block}
 section{padding-top:var(--sec)}
 .head{display:flex;justify-content:space-between;align-items:baseline;gap:16px 32px;flex-wrap:wrap;margin-bottom:clamp(28px,3vw,48px)}
@@ -72,7 +72,7 @@ a:hover>.ph img{transform:scale(1.035)}
 .p .ph{aspect-ratio:4/5;position:relative}
 .p .ph img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
 .p:hover .ph img{transform:scale(1.035)}
-.add{position:absolute;left:12px;right:12px;bottom:12px;min-height:48px;background:#fff;font-weight:500;opacity:0;transform:translateY(8px);transition:.22s}
+.add{position:absolute;left:12px;right:12px;bottom:12px;min-height:48px;background:var(--bg);font-weight:500;opacity:0;transform:translateY(8px);transition:.22s}
 .p:hover .add,.add:focus-visible{opacity:1;transform:none}
 .add:hover{background:var(--ink);color:#fff}
 .p h3{margin-top:14px}
@@ -92,7 +92,7 @@ a:hover>.ph img{transform:scale(1.035)}
 .mont .ph img{position:absolute;inset:0}
 .mont .t{display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:clamp(36px,5vw,88px) clamp(20px,5vw,88px)}
 .mont .t p{max-width:46ch;margin:22px 0 30px;font-size:18px}
-.mont .btn{background:#fff;color:var(--ink)}
+.mont .btn{background:var(--bg);color:var(--ink)}
 .mont .btn:hover{background:var(--s)}
 .mont dl{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;border-top:1px solid rgba(255,255,255,.35);padding-top:20px}
 .mont dt{opacity:.8;font-size:15px}
@@ -125,8 +125,8 @@ footer{background:var(--s);padding-block:64px 30px;font-size:15px}
 .fl fieldset{border:0;padding:0 0 26px}
 .fl legend{font-weight:500;padding:0 0 8px}
 .fl label{display:flex;align-items:center;gap:11px;min-height:36px;cursor:pointer}
-.fl input{appearance:none;width:18px;height:18px;border:1px solid #8b908b;flex:none}
-.fl input:checked{background:var(--ink);border-color:var(--ink);box-shadow:inset 0 0 0 3px #fff}
+.fl input{appearance:none;width:18px;height:18px;border:1px solid #9a8876;flex:none}
+.fl input:checked{background:var(--ink);border-color:var(--ink);box-shadow:inset 0 0 0 3px var(--bg)}
 .fl label span{margin-left:auto;color:var(--mu);font-size:14px}
 .fl summary{display:none}
 .tb{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px}
@@ -135,7 +135,7 @@ footer{background:var(--s);padding-block:64px 30px;font-size:15px}
 @media(max-width:1240px){
  .burger{display:flex!important}
  .ic{margin-left:auto}
- .nav{display:none;position:absolute;inset:100% 0 auto;background:#fff;flex-direction:column;gap:0;padding:6px var(--pad) 28px;max-height:calc(100dvh - 80px);overflow:auto;border-bottom:1px solid var(--line)}
+ .nav{display:none;position:absolute;inset:100% 0 auto;background:var(--bg);flex-direction:column;gap:0;padding:6px var(--pad) 28px;max-height:calc(100dvh - 80px);overflow:auto;border-bottom:1px solid var(--line)}
  .nav.open{display:flex}
  .ni{border-bottom:1px solid var(--line)}
  .ni>button{width:100%;text-align:left;min-height:58px;font-size:19px;box-shadow:none!important}
